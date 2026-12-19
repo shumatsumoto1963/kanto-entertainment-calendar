@@ -26,7 +26,15 @@ td a{color:var(--acc);font-weight:700;text-decoration:none}td a:hover{text-decor
 .genre{color:var(--sub);font-size:13px;margin-top:4px}
 .pill{display:inline-block;background:var(--accbg);color:var(--acc);border-radius:999px;padding:3px 12px;font-size:13px;white-space:nowrap}
 .month td{background:#fafbfe;font-weight:700;color:var(--sub)}
-@media(max-width:760px){.stats{grid-template-columns:1fr}.filters{grid-template-columns:1fr}h1{font-size:30px}th:nth-child(4),td:nth-child(4){display:none}}
+@media(max-width:760px){
+ .wrap{padding:22px 12px 44px}h1{font-size:28px}
+ .stats{grid-template-columns:repeat(3,1fr);gap:8px}.stat{padding:12px}.stat .n{font-size:20px}.stat .l{font-size:12px}
+ .filters{grid-template-columns:1fr;padding:14px}.tabs{padding:12px;gap:8px}.tabs button{padding:8px 12px;font-size:14px}
+ .bar{padding:12px;flex-wrap:wrap;gap:8px}
+ table,thead,tbody,tr,td{display:block}thead{display:none}
+ tr{border-bottom:1px solid var(--line);padding:12px 14px}td{border:none;padding:2px 0;font-size:14px}
+ td:first-child{font-size:16px}.month{padding:8px 14px}
+}
 </style></head><body>
 <div class="top"><span class="k">K</span>関東エンタメイベント台帳</div>
 <div class="wrap">
