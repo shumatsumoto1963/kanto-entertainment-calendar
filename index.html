@@ -34,6 +34,7 @@ main{max-width:960px;margin:0 auto;padding:12px 16px 48px}
 <input id="q" type="search" placeholder="キーワード・IP・会場で検索">
 <select id="pref"><option value="">都県すべて</option></select>
 <select id="genre"><option value="">ジャンルすべて</option></select>
+<select id="status"><option value="">確認状態すべて</option></select>
 </div>
 <p class="count" id="count"></p>
 <div id="list"></div>
@@ -45,33 +46,34 @@ const d=s=>{const[a,b,c]=s.split('-').map(Number);return new Date(a,b-1,c)};
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const fmt=s=>{const x=d(s);return `${x.getFullYear()}/${x.getMonth()+1}/${x.getDate()}`};
 let events=[],tab='now';
-const TABS=[['now','開催中'],['soon','終了間近（14日）'],['upcoming','開催予定'],['all','全件']];
+const TABS=[['now','開催中'],['weekend','今週末'],['soon','終了間近'],['3m','3か月先まで'],['all','全件']];
 function inTab(e){
   const s=d(e.start),en=d(e.end);
   if(tab==='now')return s<=today&&today<=en;
   if(tab==='soon')return s<=today&&today<=en&&(en-today)<=14*DAY;
-  if(tab==='upcoming')return s>today;
+  if(tab==='weekend'){const sat=new Date(today);sat.setDate(sat.getDate()+((6-sat.getDay()+7)%7));const sun=new Date(sat);sun.setDate(sun.getDate()+1);return s<=sun&&en>=sat;}
+  if(tab==='3m'){const h=new Date(today);h.setMonth(h.getMonth()+3);return en>=today&&s<=h;}
   return en>=today;
 }
 function render(){
   const q=document.getElementById('q').value.trim().toLowerCase();
-  const pref=document.getElementById('pref').value, genre=document.getElementById('genre').value;
-  const rows=events.filter(e=>inTab(e)&&(!pref||e.prefecture===pref)&&(!genre||e.genre===genre)
+  const pref=document.getElementById('pref').value, genre=document.getElementById('genre').value, status=document.getElementById('status').value;
+  const rows=events.filter(e=>inTab(e)&&(!pref||e.prefecture===pref)&&(!genre||e.genre===genre)&&(!status||e.status===status)
     &&(!q||[e.name,e.ip,e.venue,e.genre].join(' ').toLowerCase().includes(q)))
-    .sort((a,b)=>tab==='upcoming'?a.start.localeCompare(b.start):a.end.localeCompare(b.end));
+    .sort((a,b)=>(tab==='3m'||tab==='all')?a.start.localeCompare(b.start):a.end.localeCompare(b.end));
   document.getElementById('count').textContent=`${rows.length}件`;
-  document.getElementById('list').innerHTML=rows.map(e=>{
+  let lastMonth='';document.getElementById('list').innerHTML=rows.map(e=>{const mk=(tab==='3m'||tab==='all')?e.start.slice(0,7):e.end.slice(0,7);const head=mk!==lastMonth?`<h3 style="margin:22px 0 10px;font-size:15px">${mk.replace('-','年')}月</h3>`:'';lastMonth=mk;
     const left=Math.round((d(e.end)-today)/DAY);
     const soon=(d(e.start)<=today&&left>=0&&left<=14)?`<span class="soon">あと${left}日</span> `:'';
     const name=e.official_url?`<a href="${esc(e.official_url)}" target="_blank" rel="noopener">${esc(e.name)}</a>`:esc(e.name);
-    return `<article class="card"><h2>${name}</h2><div class="row">${soon}${fmt(e.start)}〜${fmt(e.end)}<br>${esc(e.venue||'')}${e.prefecture?`（${esc(e.prefecture)}）`:''}<br><span class="badge">${esc(e.genre||'その他')}</span>${e.ip?`<span class="badge">${esc(e.ip)}</span>`:''}</div></article>`;
+    return head+`<article class="card"><h2>${name}</h2><div class="row">${soon}${fmt(e.start)}〜${fmt(e.end)}<br>${esc(e.venue||'')}${e.prefecture?`（${esc(e.prefecture)}）`:''}<br><span class="badge">${esc(e.genre||'その他')}</span>${e.ip?`<span class="badge">${esc(e.ip)}</span>`:''}${e.status?`<span class="badge">${esc(e.status)}</span>`:''}</div></article>`;
   }).join('')||'<p class="count">該当なし</p>';
 }
 fetch('events.json').then(r=>r.json()).then(data=>{
   events=data.events||[];
   document.getElementById('meta').textContent=`関東7都県の展覧会・ポップアップ・体験型イベント／全${events.length}件／最終更新 ${data.updatedAt||data.asOf||''}`;
-  for(const id of['pref','genre']){
-    const key=id==='pref'?'prefecture':'genre';
+  for(const id of['pref','genre','status']){
+    const key=id==='pref'?'prefecture':id;
     [...new Set(events.map(e=>e[key]).filter(Boolean))].sort().forEach(v=>{
       const o=document.createElement('option');o.value=o.textContent=v;document.getElementById(id).append(o);});
   }
@@ -80,7 +82,7 @@ fetch('events.json').then(r=>r.json()).then(data=>{
     if(k===tab)b.className='on';
     b.onclick=()=>{tab=k;[...tabs.children].forEach(x=>x.classList.remove('on'));b.classList.add('on');render()};
     tabs.append(b);});
-  ['q','pref','genre'].forEach(id=>document.getElementById(id).addEventListener('input',render));
+  ['q','pref','genre','status'].forEach(id=>document.getElementById(id).addEventListener('input',render));
   render();
 }).catch(()=>{document.getElementById('meta').textContent='データの読み込みに失敗しました';});
 </script>
