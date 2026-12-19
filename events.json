@@ -1,7 +1,7 @@
 {
- "asOf": "2026-12-19",
- "horizon": "2027-03-19",
- "updatedAt": "2026-12-19",
+ "asOf": "2026-12-20",
+ "horizon": "2027-03-20",
+ "updatedAt": "2026-12-20",
  "events": [
   {
    "end": "2026-11-23",
@@ -730,6 +730,19 @@
    "start": "2026-12-12",
    "status": "公式確認済み",
    "venue": "TOPPA!!! BASE AKIBA"
+  },
+  {
+   "end": "2026-12-25",
+   "genre": "ポップアップショップ",
+   "id": 325,
+   "ip": "ドラゴンクエスト",
+   "name": "ドラゴンクエスト アイランド POP UPストア",
+   "official_url": "https://www.enjoytokyo.jp/event/2096747/",
+   "prefecture": "東京都",
+   "source": "レッツエンジョイ東京",
+   "start": "2026-12-19",
+   "status": "新規候補・未確認",
+   "venue": "PASONA SQUARE 広場隣接 Annex Aoyama"
   },
   {
    "end": "2026-12-26",
@@ -1733,6 +1746,19 @@
    "venue": "新宿マルイ メン"
   },
   {
+   "end": "2027-01-10",
+   "genre": "ゲーム",
+   "id": 327,
+   "ip": "UNION ARENA",
+   "name": "新春ユニアリパーティー2027 in幕張",
+   "official_url": "https://www.m-messe.co.jp/event/detail/9009",
+   "prefecture": "千葉県",
+   "source": "幕張メッセ",
+   "start": "2027-01-10",
+   "status": "新規候補・未確認",
+   "venue": "幕張メッセ 国際展示場 展示ホール10"
+  },
+  {
    "end": "2027-01-11",
    "genre": "マンガ・アニメ・キャラクター展示",
    "id": 6,
@@ -2565,6 +2591,19 @@
    "venue": "立川ステージガーデン"
   },
   {
+   "end": "2027-01-23",
+   "genre": "ゲーム",
+   "id": 328,
+   "ip": "ONE PIECE",
+   "name": "ONE PIECEカードゲーム チャンピオンシップ26-27 Season 2 エリア決勝大会 マッチングバトル",
+   "official_url": "https://www.m-messe.co.jp/event/detail/9015",
+   "prefecture": "千葉県",
+   "source": "幕張メッセ",
+   "start": "2027-01-23",
+   "status": "新規候補・未確認",
+   "venue": "幕張メッセ 国際展示場 展示ホール10〜11"
+  },
+  {
    "end": "2027-01-24",
    "genre": "その他IP催事",
    "id": 46,
@@ -2680,6 +2719,19 @@
    "start": "2027-01-23",
    "status": "公式確認済み",
    "venue": "幕張メッセ 国際展示場 展示ホール4～6"
+  },
+  {
+   "end": "2027-01-24",
+   "genre": "その他IP催事",
+   "id": 329,
+   "ip": "アイドルマスター SideM",
+   "name": "315 Production presents F@NTASTIC BATTLE FES ～Wanna step in～ 幕張公演",
+   "official_url": "https://www.m-messe.co.jp/event/detail/8960",
+   "prefecture": "千葉県",
+   "source": "幕張メッセ",
+   "start": "2027-01-23",
+   "status": "新規候補・未確認",
+   "venue": "幕張メッセ 幕張イベントホール"
   },
   {
    "end": "2027-01-25",
@@ -2927,6 +2979,19 @@
    "start": "2027-01-23",
    "status": "公式確認済み",
    "venue": "eeo Cafe 池袋"
+  },
+  {
+   "end": "2027-02-06",
+   "genre": "体験型エンターテインメント",
+   "id": 326,
+   "ip": "えのぐ",
+   "name": "enogu Battle & Music Festival 三傑",
+   "official_url": "https://panora.tokyo/archives/167738",
+   "prefecture": "東京都",
+   "source": "PANORA",
+   "start": "2027-02-06",
+   "status": "新規候補・未確認",
+   "venue": "MUSIC & PLAY LOUNGE「ASOBINOTES」（namco TOKYO内）"
   },
   {
    "end": "2027-02-07",
