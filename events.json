@@ -1008,7 +1008,7 @@
    "end": "2026-12-27",
    "genre": "マンガ・アニメ・キャラクター展示",
    "id": 114,
-   "ip": "",
+   "ip": "宇宙戦艦ヤマト",
    "name": "庵野秀明 企画・プロデュース／放送50周年記念「宇宙戦艦ヤマト 全記録展」",
    "official_url": "https://tfc-chara.net/yamato50th/news/news-52.html",
    "prefecture": "東京都",
@@ -1029,19 +1029,6 @@
    "start": "2026-12-11",
    "status": "台帳登録",
    "venue": "渋谷公園通り"
-  },
-  {
-   "end": "2026-12-27",
-   "genre": "マンガ・アニメ・キャラクター展示",
-   "id": 301,
-   "ip": "宇宙戦艦ヤマト",
-   "name": "宇宙戦艦ヤマト全記録展（北千住会場）",
-   "official_url": "https://www.0101.co.jp/084/event/",
-   "prefecture": "東京都",
-   "source": "マルイ店舗情報",
-   "start": "2026-12-11",
-   "status": "台帳登録",
-   "venue": "北千住マルイ"
   },
   {
    "end": "2026-12-27",
@@ -1458,6 +1445,19 @@
    "start": "2026-12-25",
    "status": "公式確認済み",
    "venue": "新宿マルイ アネックス"
+  },
+  {
+   "end": "2027-01-04",
+   "genre": "ポップアップショップ",
+   "id": 345,
+   "ip": "プリキュア",
+   "name": "プリキュア プリティストア出張店2026 in OIOI",
+   "official_url": "https://www.0101.co.jp/082/event/",
+   "prefecture": "神奈川県",
+   "source": "マルイ店舗情報",
+   "start": "2026-12-25",
+   "status": "台帳登録",
+   "venue": "海老名マルイ"
   },
   {
    "end": "2027-01-05",
@@ -2476,6 +2476,19 @@
   {
    "end": "2027-01-17",
    "genre": "ポップアップショップ",
+   "id": 344,
+   "ip": "ブルーロック",
+   "name": "ブルーロック2027 CARAVAN -MOKOMOKO SHEEP TRAIL-",
+   "official_url": "https://www.0101.co.jp/721/event/",
+   "prefecture": "東京都",
+   "source": "マルイ店舗情報",
+   "start": "2027-01-08",
+   "status": "台帳登録",
+   "venue": "渋谷モディ"
+  },
+  {
+   "end": "2027-01-17",
+   "genre": "ポップアップショップ",
    "id": 229,
    "ip": "",
    "name": "すーぱーそに子 デビュー20周年記念 POP UP SHOP",
@@ -2982,6 +2995,19 @@
   },
   {
    "end": "2027-01-31",
+   "genre": "ポップアップショップ",
+   "id": 342,
+   "ip": "終遠のヴィルシュ",
+   "name": "終遠のヴィルシュ ～Boutique du 5e anniversaire～",
+   "official_url": "https://www.0101.co.jp/005/event/",
+   "prefecture": "東京都",
+   "source": "マルイ店舗情報",
+   "start": "2027-01-22",
+   "status": "台帳登録",
+   "venue": "新宿マルイ アネックス"
+  },
+  {
+   "end": "2027-01-31",
    "genre": "マンガ・アニメ・キャラクター展示",
    "id": 256,
    "ip": "魔法使いの約束",
@@ -3226,6 +3252,19 @@
    "start": "2027-01-23",
    "status": "台帳登録",
    "venue": "アニメイト池袋本店"
+  },
+  {
+   "end": "2027-02-07",
+   "genre": "ポップアップショップ",
+   "id": 343,
+   "ip": "アイドルマスター シャイニーカラーズ",
+   "name": "アイドルマスター シャイニーカラーズ I'm a Cutie Finder POPUP SHOP",
+   "official_url": "https://www.0101.co.jp/086/event/",
+   "prefecture": "東京都",
+   "source": "マルイ店舗情報",
+   "start": "2027-01-29",
+   "status": "台帳登録",
+   "venue": "有楽町マルイ"
   },
   {
    "end": "2027-02-08",
