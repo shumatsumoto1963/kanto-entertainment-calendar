@@ -1422,19 +1422,6 @@
   },
   {
    "end": "2027-01-04",
-   "genre": "ポップアップショップ",
-   "id": 295,
-   "ip": "86―エイティシックス―",
-   "name": "TVアニメ『86―エイティシックス―』POP UP SHOP",
-   "official_url": "https://www.0101.co.jp/058/event/",
-   "prefecture": "東京都",
-   "source": "マルイ店舗情報",
-   "start": "2026-12-19",
-   "status": "台帳登録",
-   "venue": "上野マルイ"
-  },
-  {
-   "end": "2027-01-04",
    "genre": "その他IP催事",
    "id": 182,
    "ip": "",
@@ -1652,19 +1639,6 @@
    "source": "保存台帳",
    "start": "2026-12-18",
    "status": "公式確認済み",
-   "venue": "有楽町マルイ"
-  },
-  {
-   "end": "2027-01-10",
-   "genre": "ポップアップショップ",
-   "id": 307,
-   "ip": "",
-   "name": "TVアニメ『バーテックスフォース』最終回記念ポップアップショップ",
-   "official_url": "https://www.0101.co.jp/086/event/",
-   "prefecture": "東京都",
-   "source": "マルイ店舗情報",
-   "start": "2026-12-18",
-   "status": "台帳登録",
    "venue": "有楽町マルイ"
   },
   {
@@ -3784,19 +3758,6 @@
    "source": "保存台帳",
    "start": "2027-03-05",
    "status": "公式確認済み",
-   "venue": "東京アニメセンター in DNP PLAZA SHIBUYA（渋谷モディ2F）"
-  },
-  {
-   "end": "2027-03-14",
-   "genre": "ポップアップショップ",
-   "id": 324,
-   "ip": "爆走兄弟レッツ＆ゴー!!",
-   "name": "アニメ『爆走兄弟レッツ＆ゴー!!』30周年記念展 POP UP SHOP 渋谷会場",
-   "official_url": "https://tokyoanimecenter.jp/event/letsgo_30exh_popup_2703/",
-   "prefecture": "東京都",
-   "source": "東京アニメセンター",
-   "start": "2027-03-05",
-   "status": "台帳登録",
    "venue": "東京アニメセンター in DNP PLAZA SHIBUYA（渋谷モディ2F）"
   },
   {
