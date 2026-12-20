@@ -46,7 +46,7 @@ td a{color:var(--acc);font-weight:700;text-decoration:none}td a:hover{text-decor
 <div class="stat"><div class="l">終了・保管</div><div class="n" id="s-end">–</div></div>
 </div>
 <div class="panel">
-<div class="tabs" id="tabs"></div>
+<div class="tabs" id="tabs"></div><div id="monthbar" style="display:none;padding:0 20px 12px"><label style="font-size:13px;color:var(--sub)">月 </label><select id="month" style="padding:8px;border:1px solid var(--line);border-radius:8px"></select></div>
 <div class="filters">
 <div><label>キーワード</label><input id="q" type="search" placeholder="イベント名・IP・会場など"></div>
 <div><label>都県</label><select id="pref"><option value="">すべての都県</option></select></div>
@@ -61,13 +61,14 @@ td a{color:var(--acc);font-weight:700;text-decoration:none}td a:hover{text-decor
 const DAY=86400000,today=new Date();today.setHours(0,0,0,0);
 const d=s=>{const[a,b,c]=s.split('-').map(Number);return new Date(a,b-1,c)};
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-let events=[],tab='all';
+let events=[],tab='all',selMonth='';
 const TABS=[['all','通常一覧'],['month','月別'],['now','開催中'],['weekend','今週末'],['nextweekend','来週末'],['thismonth','今月中'],['upcoming','開催予定'],['ended','終了・保管']];
 const state=e=>d(e.end)<today?'終了':d(e.start)>today?'開催予定':'開催中';
 function range(tab){const dow=today.getDay();const sat=new Date(today.getTime()+((6-dow+7)%7)*DAY);const sun=new Date(sat.getTime()+DAY);
  if(tab==='weekend')return[sat,sun];if(tab==='nextweekend')return[new Date(sat.getTime()+7*DAY),new Date(sun.getTime()+7*DAY)];
  if(tab==='thismonth')return[today,new Date(today.getFullYear(),today.getMonth()+1,0)];return null;}
 function inTab(e){const s=state(e);const r=range(tab);
+ if(tab==='month'&&selMonth){const[a,b]=selMonth.split('-').map(Number);const ms=new Date(a,b-1,1),me=new Date(a,b,0);return d(e.start)<=me&&d(e.end)>=ms;}
  if(r)return d(e.start)<=r[1]&&d(e.end)>=r[0];
  if(tab==='now')return s==='開催中';if(tab==='upcoming')return s==='開催予定';if(tab==='ended')return s==='終了';
  return s!=='終了';}
@@ -93,8 +94,12 @@ fetch('events.json').then(r=>r.json()).then(data=>{
   [...new Set(events.map(e=>e[key]).filter(Boolean))].sort().forEach(v=>{const o=document.createElement('option');o.value=o.textContent=v;document.getElementById(id).append(o)});
  const tabs=document.getElementById('tabs');
  TABS.forEach(([k,label])=>{const b=document.createElement('button');b.textContent=label;if(k===tab)b.className='on';
-  b.onclick=()=>{tab=k;[...tabs.children].forEach(x=>x.classList.remove('on'));b.classList.add('on');render()};tabs.append(b)});
+  b.onclick=()=>{tab=k;document.getElementById('monthbar').style.display=k==='month'?'block':'none';[...tabs.children].forEach(x=>x.classList.remove('on'));b.classList.add('on');render()};tabs.append(b)});
  ['q','pref','genre'].forEach(id=>document.getElementById(id).addEventListener('input',render));
+ const months=[...new Set(events.flatMap(e=>{const out=[];let cur=new Date(d(e.start).getFullYear(),d(e.start).getMonth(),1);const end=d(e.end);while(cur<=end){out.push(cur.getFullYear()+'-'+String(cur.getMonth()+1).padStart(2,'0'));cur=new Date(cur.getFullYear(),cur.getMonth()+1,1)}return out}))].sort();
+ const msel=document.getElementById('month');months.forEach(m=>{const o=document.createElement('option');o.value=m;o.textContent=m.replace('-','年')+'月';msel.append(o)});
+ selMonth=today.getFullYear()+'-'+String(today.getMonth()+1).padStart(2,'0');if(months.includes(selMonth))msel.value=selMonth;else selMonth=msel.value;
+ msel.addEventListener('input',()=>{selMonth=msel.value;render()});
  document.getElementById('reload').onclick=()=>location.reload();
  document.getElementById('csv').onclick=()=>{
   const head=['イベント名','開始日','終了日','会場','都県','ジャンル','IP','公式URL','出典','確認状態'];
