@@ -69,7 +69,7 @@ function range(tab){const dow=today.getDay();const sat=new Date(today.getTime()+
  if(tab==='thismonth')return[today,new Date(today.getFullYear(),today.getMonth()+1,0)];return null;}
 function inTab(e){const s=state(e);const r=range(tab);
  if(tab==='month'&&selMonth){const[a,b]=selMonth.split('-').map(Number);const ms=new Date(a,b-1,1),me=new Date(a,b,0);return d(e.start)<=me&&d(e.end)>=ms;}
- if(r)return d(e.start)<=r[1]&&d(e.end)>=r[0];
+ if(r)return (d(e.start)>=r[0]&&d(e.start)<=r[1])||(d(e.end)>=r[0]&&d(e.end)<=r[1]);
  if(tab==='now')return s==='開催中';if(tab==='upcoming')return s==='開催予定';if(tab==='ended')return s==='終了';
  return s!=='終了';}
 function render(){
