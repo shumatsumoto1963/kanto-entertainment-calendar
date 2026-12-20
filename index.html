@@ -62,9 +62,13 @@ const DAY=86400000,today=new Date();today.setHours(0,0,0,0);
 const d=s=>{const[a,b,c]=s.split('-').map(Number);return new Date(a,b-1,c)};
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let events=[],tab='all';
-const TABS=[['all','通常一覧'],['month','月別'],['now','開催中'],['upcoming','開催予定'],['ended','終了・保管']];
+const TABS=[['all','通常一覧'],['month','月別'],['now','開催中'],['weekend','今週末'],['nextweekend','来週末'],['thismonth','今月中'],['upcoming','開催予定'],['ended','終了・保管']];
 const state=e=>d(e.end)<today?'終了':d(e.start)>today?'開催予定':'開催中';
-function inTab(e){const s=state(e);
+function range(tab){const dow=today.getDay();const sat=new Date(today.getTime()+((6-dow+7)%7)*DAY);const sun=new Date(sat.getTime()+DAY);
+ if(tab==='weekend')return[sat,sun];if(tab==='nextweekend')return[new Date(sat.getTime()+7*DAY),new Date(sun.getTime()+7*DAY)];
+ if(tab==='thismonth')return[today,new Date(today.getFullYear(),today.getMonth()+1,0)];return null;}
+function inTab(e){const s=state(e);const r=range(tab);
+ if(r)return d(e.start)<=r[1]&&d(e.end)>=r[0];
  if(tab==='now')return s==='開催中';if(tab==='upcoming')return s==='開催予定';if(tab==='ended')return s==='終了';
  return s!=='終了';}
 function render(){
