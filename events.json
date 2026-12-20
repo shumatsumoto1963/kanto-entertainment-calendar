@@ -1,7 +1,7 @@
 {
- "asOf": "2026-12-20",
- "horizon": "2027-03-20",
- "updatedAt": "2026-12-20",
+ "asOf": "2026-12-21",
+ "horizon": "2027-03-21",
+ "updatedAt": "2026-12-21",
  "events": [
   {
    "end": "2026-11-23",
@@ -707,6 +707,19 @@
   },
   {
    "end": "2026-12-25",
+   "genre": "原画展",
+   "id": 334,
+   "ip": "Christmas Exhibition 2026",
+   "name": "Christmas Exhibition 2026",
+   "official_url": "https://libestgallery.jp/2026-12-08/",
+   "prefecture": "東京都",
+   "source": "リベストギャラリー創・優・プラザ",
+   "start": "2026-12-08",
+   "status": "新規候補・未確認",
+   "venue": "リベストギャラリー優"
+  },
+  {
+   "end": "2026-12-25",
    "genre": "ポップアップショップ",
    "id": 88,
    "ip": "",
@@ -821,6 +834,19 @@
    "start": "2026-11-20",
    "status": "台帳登録",
    "venue": "町田モディ"
+  },
+  {
+   "end": "2026-12-27",
+   "genre": "コラボカフェ",
+   "id": 331,
+   "ip": "プリキュア",
+   "name": "『名探偵プリキュア！』COLLABORATION CAFE",
+   "official_url": "https://animeanime.jp/article/2026/12/20/105785.html",
+   "prefecture": "東京都",
+   "source": "アニメ！アニメ！",
+   "start": "2026-11-26",
+   "status": "新規候補・未確認",
+   "venue": "COLLABO PARADISE 新宿マルイアネックス店"
   },
   {
    "end": "2026-12-27",
@@ -1240,7 +1266,7 @@
   },
   {
    "end": "2026-12-31",
-   "genre": "体験型エンターテインメント",
+   "genre": "その他IP催事",
    "id": 4,
    "ip": "",
    "name": "永遠なるガウディ ～VRで辿る、サグラダ・ファミリアの奇跡～",
@@ -1838,6 +1864,19 @@
   },
   {
    "end": "2027-01-11",
+   "genre": "コラボカフェ",
+   "id": 337,
+   "ip": "ストレンジャー・シングス",
+   "name": "Netflixシリーズ「ストレンジャー・シングス 未知の世界」10周年記念CAFE",
+   "official_url": "https://ltr-inc.co.jp/news/26831/",
+   "prefecture": "東京都",
+   "source": "BOX cafe&space",
+   "start": "2026-12-11",
+   "status": "新規候補・未確認",
+   "venue": "BOX cafe&space GEMS渋谷店"
+  },
+  {
+   "end": "2027-01-11",
    "genre": "マンガ・アニメ・キャラクター展示",
    "id": 123,
    "ip": "",
@@ -2280,7 +2319,7 @@
   },
   {
    "end": "2027-01-17",
-   "genre": "マンガ・アニメ・キャラクター展示",
+   "genre": "その他IP催事",
    "id": 108,
    "ip": "",
    "name": "ブルーアーカイブ アビドスアクアリウム～海の観察記録～",
@@ -2303,6 +2342,19 @@
    "start": "2026-12-11",
    "status": "公式確認済み",
    "venue": "BOX cafe&space グランドスケープ池袋店"
+  },
+  {
+   "end": "2027-01-17",
+   "genre": "原画展",
+   "id": 330,
+   "ip": "",
+   "name": "干支の未展",
+   "official_url": "https://libestgallery.jp/schedule/",
+   "prefecture": "東京都",
+   "source": "リベストギャラリー",
+   "start": "2026-12-18",
+   "status": "台帳登録",
+   "venue": "リベストギャラリー創"
   },
   {
    "end": "2027-01-17",
@@ -2503,7 +2555,7 @@
    "end": "2027-01-19",
    "genre": "マンガ・アニメ・キャラクター展示",
    "id": 159,
-   "ip": "しろたん",
+   "ip": "",
    "name": "しろたん のんびりふわふわ展",
    "official_url": "https://www.tv-asahi.co.jp/sirotan/info/0011/",
    "prefecture": "東京都",
@@ -2566,7 +2618,20 @@
   },
   {
    "end": "2027-01-24",
-   "genre": "原画展",
+   "genre": "コラボカフェ",
+   "id": 338,
+   "ip": "ミッフィー",
+   "name": "ミッフィーほかほかダイニング",
+   "official_url": "https://hokahoka-dining.ltr-online.com/",
+   "prefecture": "東京都",
+   "source": "BOX cafe&space",
+   "start": "2026-10-31",
+   "status": "新規候補・未確認",
+   "venue": "BOX cafe&space 東京ソラマチ店"
+  },
+  {
+   "end": "2027-01-24",
+   "genre": "その他IP催事",
    "id": 46,
    "ip": "",
    "name": "近藤聡乃 夢のタイトル",
@@ -2693,6 +2758,19 @@
    "start": "2027-01-23",
    "status": "台帳登録",
    "venue": "幕張メッセ 幕張イベントホール"
+  },
+  {
+   "end": "2027-01-24",
+   "genre": "ゲーム",
+   "id": 332,
+   "ip": "ONE PIECEカードゲーム",
+   "name": "ONE PIECEカードゲーム エクストラチャンピオンシップ26-27 Season 2 予選大会 マッチングバトル",
+   "official_url": "https://www.m-messe.co.jp/event/detail/9016",
+   "prefecture": "千葉県",
+   "source": "幕張メッセ",
+   "start": "2027-01-24",
+   "status": "新規候補・未確認",
+   "venue": "幕張メッセ 国際展示場 展示ホール10〜11"
   },
   {
    "end": "2027-01-25",
@@ -2865,6 +2943,32 @@
   },
   {
    "end": "2027-01-31",
+   "genre": "ポップアップショップ",
+   "id": 339,
+   "ip": "プリキュア",
+   "name": "CURE/W ～PRECURE COSME COLLECTION～",
+   "official_url": "https://bandainamco-am.co.jp/crossstore/topics/all/20261201.html",
+   "prefecture": "東京都",
+   "source": "バンダイナムコ Cross Store 東京",
+   "start": "2027-01-16",
+   "status": "新規候補・未確認",
+   "venue": "バンダイナムコ Cross Store 東京"
+  },
+  {
+   "end": "2027-01-31",
+   "genre": "ポップアップショップ",
+   "id": 335,
+   "ip": "KUMIN",
+   "name": "KUMIN オ・ド・リ・マ・ショ",
+   "official_url": "https://libestgallery.jp/2027-01-19/",
+   "prefecture": "東京都",
+   "source": "リベストギャラリー創・優・プラザ",
+   "start": "2027-01-19",
+   "status": "新規候補・未確認",
+   "venue": "リベストギャラリー優"
+  },
+  {
+   "end": "2027-01-31",
    "genre": "マンガ・アニメ・キャラクター展示",
    "id": 245,
    "ip": "",
@@ -2890,6 +2994,19 @@
    "venue": "新宿パークタワーホール"
   },
   {
+   "end": "2027-02-01",
+   "genre": "原画展",
+   "id": 341,
+   "ip": "7日",
+   "name": "7日個展「TOKIMEKI Closet」",
+   "official_url": "https://gallery.gaaat.com/collections/nanoka-ex",
+   "prefecture": "東京都",
+   "source": "GAAAT GALLERY",
+   "start": "2027-01-29",
+   "status": "新規候補・未確認",
+   "venue": "GAAAT GALLERY TOKYO_"
+  },
+  {
    "end": "2027-02-02",
    "genre": "その他IP催事",
    "id": 215,
@@ -2901,6 +3018,19 @@
    "start": "2027-01-07",
    "status": "台帳登録",
    "venue": "RAKU CAFE 池袋1号店"
+  },
+  {
+   "end": "2027-02-03",
+   "genre": "原画展",
+   "id": 333,
+   "ip": "小岩井カリナ・武藤挺一",
+   "name": "小岩井カリナ・武藤挺一展",
+   "official_url": "https://libestgallery.jp/2027-01-28/",
+   "prefecture": "東京都",
+   "source": "リベストギャラリー創・優・プラザ",
+   "start": "2027-01-28",
+   "status": "新規候補・未確認",
+   "venue": "リベストギャラリー創"
   },
   {
    "end": "2027-02-04",
@@ -2992,6 +3122,19 @@
    "start": "2026-12-16",
    "status": "台帳登録",
    "venue": "motto cafe 池袋店"
+  },
+  {
+   "end": "2027-02-07",
+   "genre": "コラボカフェ",
+   "id": 336,
+   "ip": "葬送のフリーレン",
+   "name": "葬送のフリーレンCafe ～Winter Journey～",
+   "official_url": "https://ltr-inc.co.jp/news/26836/",
+   "prefecture": "東京都",
+   "source": "BOX cafe&space",
+   "start": "2026-12-17",
+   "status": "新規候補・未確認",
+   "venue": "BOX cafe&space ルミネエスト新宿1号店"
   },
   {
    "end": "2027-02-07",
@@ -3138,7 +3281,7 @@
   },
   {
    "end": "2027-02-14",
-   "genre": "マンガ・アニメ・キャラクター展示",
+   "genre": "その他IP催事",
    "id": 34,
    "ip": "",
    "name": "星の王子さま 大切なものを探しに空の旅へ",
@@ -3190,7 +3333,7 @@
   },
   {
    "end": "2027-02-14",
-   "genre": "マンガ・アニメ・キャラクター展示",
+   "genre": "その他IP催事",
    "id": 149,
    "ip": "銀魂",
    "name": "銀魂わーるど２～戦の攻め時は己で決めるもの～",
@@ -3658,6 +3801,19 @@
   },
   {
    "end": "2027-03-07",
+   "genre": "体験型エンターテインメント",
+   "id": 340,
+   "ip": "機動戦士ガンダムSEED",
+   "name": "機動戦士ガンダムSEED WORLD 横浜会場",
+   "official_url": "https://bandainamco-am.co.jp/crossstore/store/yokohama-wp2/news/20261129.html",
+   "prefecture": "神奈川県",
+   "source": "バンダイナムコ Cross Store 東京",
+   "start": "2027-01-15",
+   "status": "新規候補・未確認",
+   "venue": "バンダイナムコ Cross Store 横浜"
+  },
+  {
+   "end": "2027-03-07",
    "genre": "マンガ・アニメ・キャラクター展示",
    "id": 265,
    "ip": "",
@@ -3748,21 +3904,8 @@
    "venue": "東京アニメセンター in DNP PLAZA SHIBUYA（渋谷モディ2F）"
   },
   {
-   "end": "2027-04-15",
-   "genre": "体験型エンターテインメント",
-   "id": 48,
-   "ip": "",
-   "name": "ティム・バートンのラビリンス",
-   "official_url": "https://prtimes.jp/main/html/rd/p/000000004.000187828.html",
-   "prefecture": "東京都",
-   "source": "保存台帳",
-   "start": "2026-11-25",
-   "status": "公式確認済み",
-   "venue": "CREVIA BASE Tokyo"
-  },
-  {
    "end": "2027-03-21",
-   "genre": "原画展",
+   "genre": "その他IP催事",
    "id": 212,
    "ip": "",
    "name": "日本映画と画コンテ 橋爪謙始の仕事",
@@ -4021,6 +4164,19 @@
    "venue": "東京タワー フットタウン地下1階 タワーホールB"
   },
   {
+   "end": "2027-04-15",
+   "genre": "体験型エンターテインメント",
+   "id": 48,
+   "ip": "",
+   "name": "ティム・バートンのラビリンス",
+   "official_url": "https://prtimes.jp/main/html/rd/p/000000004.000187828.html",
+   "prefecture": "東京都",
+   "source": "保存台帳",
+   "start": "2026-11-25",
+   "status": "公式確認済み",
+   "venue": "CREVIA BASE Tokyo"
+  },
+  {
    "end": "2027-05-09",
    "genre": "体験型エンターテインメント",
    "id": 31,
@@ -4175,18 +4331,6 @@
    "start": "2026-12-19",
    "status": "公式確認済み",
    "venue": "角川武蔵野ミュージアム 1Fグランドギャラリー"
-  },
-  {
-   "name": "干支の未展",
-   "start": "2026-12-18",
-   "end": "2027-01-17",
-   "venue": "リベストギャラリー創",
-   "prefecture": "東京都",
-   "genre": "原画展",
-   "ip": "",
-   "official_url": "https://libestgallery.jp/schedule/",
-   "source": "リベストギャラリー",
-   "status": "台帳登録"
   }
  ]
 }
