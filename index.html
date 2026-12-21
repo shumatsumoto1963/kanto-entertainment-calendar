@@ -90,8 +90,9 @@ fetch('events.json').then(r=>r.json()).then(data=>{
  document.getElementById('s-up').textContent=events.filter(e=>state(e)==='開催予定').length+' 件';
  document.getElementById('s-end').textContent=events.filter(e=>state(e)==='終了').length+' 件';
  document.getElementById('meta').textContent='最終更新 '+(data.updatedAt||data.asOf||'');
+ const GENRE_ORDER=['ゲーム','マンガ','アニメ','映画・特撮','キャラクター展示','模型・ホビー','体験型エンターテインメント','ポップアップショップ','コラボカフェ','コスプレ','その他IP催事'];
  for(const[id,key]of[['pref','prefecture'],['genre','genre']])
-  [...new Set(events.map(e=>e[key]).filter(Boolean))].sort().forEach(v=>{const o=document.createElement('option');o.value=o.textContent=v;document.getElementById(id).append(o)});
+  [...new Set(events.map(e=>e[key]).filter(Boolean))].sort((a,b)=>key==='genre'?(GENRE_ORDER.indexOf(a)-GENRE_ORDER.indexOf(b)):a.localeCompare(b,'ja')).forEach(v=>{const o=document.createElement('option');o.value=o.textContent=v;document.getElementById(id).append(o)});
  const tabs=document.getElementById('tabs');
  TABS.forEach(([k,label])=>{const b=document.createElement('button');b.textContent=label;if(k===tab)b.className='on';
   b.onclick=()=>{tab=k;document.getElementById('monthbar').style.display=k==='month'?'block':'none';[...tabs.children].forEach(x=>x.classList.remove('on'));b.classList.add('on');render()};tabs.append(b)});
