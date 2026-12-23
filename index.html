@@ -74,13 +74,22 @@ function render(){
    if(tab==='now')return a.end.localeCompare(b.end)||a.start.localeCompare(b.start);
    if(tab==='ended')return b.end.localeCompare(a.end);
    return a.start.localeCompare(b.start)||a.end.localeCompare(b.end);});
- document.getElementById('count').textContent=`${rows.length} 件表示 ／ 全 ${events.length} 件`;
- let last='';
- document.getElementById('list').innerHTML=rows.map(e=>{
-  const mk=e.start.slice(0,7);const head=(tab==='month'&&mk!==last)?`<tr class="month"><td colspan="5">${mk.replace('-','年')}月</td></tr>`:'';last=mk;
+ const rowHtml=e=>{
   const name=e.official_url?`<a href="${esc(e.official_url)}" target="_blank" rel="noopener">${esc(e.name)}</a>`:esc(e.name);
-  return head+`<tr><td>${name}<div class="genre">${esc(e.genre||'')}</div></td><td style="white-space:nowrap">${fmtRange(e)}</td><td>${esc(e.prefecture||'')} / ${esc(e.venue||'')}</td><td><span class="pill">${state(e)}</span></td><td>${(e.status||'').includes('未確認')?`<span class="pill warn">${esc(e.status)}</span>`:`<span class="status">${esc(e.status||'')}</span>`}</td></tr>`;
- }).join('')||'<tr><td colspan="5">該当なし</td></tr>';
+  const endBadge=(tab==='month'&&e.start.slice(0,7)===selMonth&&e.end.slice(0,7)===selMonth)?' <span class="pill">この月に終了</span>':'';
+  return `<tr><td>${name}<div class="genre">${esc(e.genre||'')}</div></td><td style="white-space:nowrap">${fmtRange(e)}</td><td>${esc(e.prefecture||'')} / ${esc(e.venue||'')}</td><td><span class="pill">${state(e)}</span>${endBadge}</td><td>${(e.status||'').includes('未確認')?`<span class="pill warn">${esc(e.status)}</span>`:`<span class="status">${esc(e.status||'')}</span>`}</td></tr>`;
+ };
+ if(tab==='month'&&selMonth){
+  const starts=rows.filter(e=>e.start.slice(0,7)===selMonth).sort((a,b)=>a.start.localeCompare(b.start)||a.end.localeCompare(b.end));
+  const ends=rows.filter(e=>e.start.slice(0,7)<selMonth&&e.end.slice(0,7)===selMonth).sort((a,b)=>a.end.localeCompare(b.end)||a.start.localeCompare(b.start));
+  const ongoing=rows.filter(e=>e.start.slice(0,7)<selMonth&&e.end.slice(0,7)>selMonth).sort((a,b)=>a.end.localeCompare(b.end)||a.start.localeCompare(b.start));
+  document.getElementById('count').textContent=`${rows.length} 件表示（始まる ${starts.length}／終わる ${ends.length}／開催中 ${ongoing.length}）／ 全 ${events.length} 件`;
+  const sec=(label,list)=>list.length?`<tr class="month"><td colspan="5">${label}（${list.length}件）</td></tr>`+list.map(rowHtml).join(''):'';
+  document.getElementById('list').innerHTML=(sec('その月に始まるもの',starts)+sec('その月に終わるもの',ends)+sec('その月も開催中',ongoing))||'<tr><td colspan="5">該当なし</td></tr>';
+ }else{
+  document.getElementById('count').textContent=`${rows.length} 件表示 ／ 全 ${events.length} 件`;
+  document.getElementById('list').innerHTML=rows.map(rowHtml).join('')||'<tr><td colspan="5">該当なし</td></tr>';
+ }
 }
 fetch('events.json').then(r=>r.json()).then(data=>{
  events=data.events||[];
