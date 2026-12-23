@@ -1,7 +1,5 @@
 {
   "asOf": "2026-12-23",
-  "horizon": "2027-03-23",
-  "updatedAt": "2026-12-23",
   "events": [
     {
       "end": "2026-11-23",
@@ -886,6 +884,19 @@
       "start": "2026-11-28",
       "status": "公式確認済み",
       "venue": "東京アニメセンター in DNP PLAZA SHIBUYA（渋谷モディ2F）"
+    },
+    {
+      "end": "2026-12-27",
+      "genre": "その他IP催事",
+      "id": 372,
+      "ip": "FANTASTICS",
+      "name": "FANTASTICS “Echoes” POP-UP",
+      "official_url": "https://shibuya109.jp/topics/dispfantastics-echoes-pop-up/",
+      "prefecture": "東京都",
+      "source": "MAGNET by SHIBUYA109",
+      "start": "2026-12-01",
+      "status": "公式確認済み",
+      "venue": "SHIBUYA109渋谷店 8F DISP!!!"
     },
     {
       "end": "2026-12-27",
@@ -2043,6 +2054,19 @@
       "start": "2026-12-24",
       "status": "台帳登録",
       "venue": "新宿マルイ 本館"
+    },
+    {
+      "end": "2027-01-11",
+      "genre": "キャラクター展示",
+      "id": 371,
+      "ip": "ハハハとエエエ",
+      "name": "ハハハとエエエのPOPUP SHOP",
+      "official_url": "https://shibuya109.jp/topics/disphahahatoeee-popup-shop/",
+      "prefecture": "東京都",
+      "source": "MAGNET by SHIBUYA109",
+      "start": "2026-12-24",
+      "status": "公式確認済み",
+      "venue": "SHIBUYA109渋谷店 B1F DISP!!!"
     },
     {
       "end": "2027-01-11",
@@ -4657,5 +4681,7 @@
       "status": "公式確認済み",
       "venue": "角川武蔵野ミュージアム 1Fグランドギャラリー"
     }
-  ]
+  ],
+  "horizon": "2027-03-23",
+  "updatedAt": "2026-12-23"
 }
