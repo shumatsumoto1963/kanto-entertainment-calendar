@@ -1,5 +1,7 @@
 {
-  "asOf": "2026-12-23",
+  "asOf": "2026-12-24",
+  "horizon": "2027-03-24",
+  "updatedAt": "2026-12-24",
   "events": [
     {
       "end": "2026-11-23",
@@ -1174,6 +1176,19 @@
     {
       "end": "2026-12-27",
       "genre": "体験型エンターテインメント",
+      "id": 399,
+      "ip": "Muse",
+      "name": "Meet your Muse",
+      "official_url": "https://kai-you.net/article/97527",
+      "prefecture": "東京都",
+      "source": "KAI-YOU",
+      "start": "2026-12-23",
+      "status": "台帳登録",
+      "venue": "六本木ヒルズアリーナ"
+    },
+    {
+      "end": "2026-12-27",
+      "genre": "体験型エンターテインメント",
       "id": 191,
       "ip": "",
       "name": "体験型リアル謎解きゲーム「TABOO 7」",
@@ -1226,6 +1241,19 @@
     {
       "end": "2026-12-28",
       "genre": "ポップアップショップ",
+      "id": 415,
+      "ip": "リサとガスパール",
+      "name": "リサとガスパール French Heart POPUP SHOP",
+      "official_url": "https://www.keionet.com/info/shinjuku/topics/007426.html",
+      "prefecture": "東京都",
+      "source": "京王百貨店 新宿店",
+      "start": "2026-11-27",
+      "status": "公式確認済み",
+      "venue": "京王百貨店 新宿店 7階パイレーツ・ファクトリー・ギフツ"
+    },
+    {
+      "end": "2026-12-28",
+      "genre": "ポップアップショップ",
       "id": 67,
       "ip": "",
       "name": "あおぎり高校 POP UP SHOP",
@@ -1274,6 +1302,19 @@
       "start": "2026-12-25",
       "status": "公式確認済み",
       "venue": "ギャラリーしみず"
+    },
+    {
+      "end": "2026-12-29",
+      "genre": "その他IP催事",
+      "id": 397,
+      "ip": "押切蓮介・田中かえ",
+      "name": "押切蓮介 × 田中かえ コラボ展示",
+      "official_url": "https://collabo-cafe.com/events/collabo/oshikiri-rensuke-tanaka-kae-gengaten-tenjikai-beams-japan-2026",
+      "prefecture": "東京都",
+      "source": "コラボカフェ",
+      "start": "2026-12-25",
+      "status": "台帳登録",
+      "venue": "ビームス ジャパン 4階 TOKYO CULTUART by BEAMS"
     },
     {
       "end": "2026-12-29",
@@ -2942,6 +2983,19 @@
     {
       "end": "2027-01-24",
       "genre": "ポップアップショップ",
+      "id": 414,
+      "ip": "Stray Kids",
+      "name": "Stray Kids WINTER POPUP STORE 2027",
+      "official_url": "https://shibuya109.jp/topics/disp-stray-kids-winter2027/",
+      "prefecture": "東京都",
+      "source": "MAGNET by SHIBUYA109",
+      "start": "2027-01-02",
+      "status": "公式確認済み",
+      "venue": "SHIBUYA109渋谷店 8階 DISP!!!"
+    },
+    {
+      "end": "2027-01-24",
+      "genre": "ポップアップショップ",
       "id": 214,
       "ip": "BEYBLADE X",
       "name": "BEYBLADE X POP UP SHOP in 東京アニメセンター",
@@ -3172,6 +3226,19 @@
       "start": "2027-01-22",
       "status": "公式確認済み",
       "venue": "TO POP-UP 渋谷サクラステージ店"
+    },
+    {
+      "end": "2027-01-28",
+      "genre": "ポップアップショップ",
+      "id": 398,
+      "ip": "モンチッチ",
+      "name": "MONCHHICHI and BEBICHHICHI フルーツバスケット2027",
+      "official_url": "https://www.tokyoeki-1bangai.co.jp/event/detail/index_cd-001310.html",
+      "prefecture": "東京都",
+      "source": "東京駅一番街",
+      "start": "2027-01-22",
+      "status": "公式確認済み",
+      "venue": "東京駅一番街 地下1階 東京キャラクターストリート いちばんプラザ"
     },
     {
       "end": "2027-01-30",
@@ -3916,6 +3983,19 @@
     },
     {
       "end": "2027-02-14",
+      "genre": "体験型エンターテインメント",
+      "id": 401,
+      "ip": "ちいかわ",
+      "name": "ちいかわパーク バレンタインシーズン",
+      "official_url": "https://prtimes.com/main/html/rd/p/000000150.000074811.html",
+      "prefecture": "東京都",
+      "source": "PR TIMES",
+      "start": "2027-01-14",
+      "status": "台帳登録",
+      "venue": "ちいかわパーク"
+    },
+    {
+      "end": "2027-02-14",
       "genre": "ポップアップショップ",
       "id": 304,
       "ip": "ゴールデンカムイ",
@@ -4108,6 +4188,19 @@
       "start": "2026-12-19",
       "status": "公式確認済み",
       "venue": "YURAKUCHO MUSEUM"
+    },
+    {
+      "end": "2027-02-23",
+      "genre": "アニメ",
+      "id": 411,
+      "ip": "BanG Dream!",
+      "name": "サンシャイン水族館×TVアニメ「BanG Dream! MyGO!!!!! // Ave Mujica」迷い星のaquarium",
+      "official_url": "https://sunshinecity.jp/aquarium/event_performance/event/entry-39683.html",
+      "prefecture": "東京都",
+      "source": "サンシャインシティ",
+      "start": "2027-01-22",
+      "status": "公式確認済み",
+      "venue": "サンシャイン水族館"
     },
     {
       "end": "2027-02-23",
@@ -4332,6 +4425,19 @@
     },
     {
       "end": "2027-02-28",
+      "genre": "コラボカフェ",
+      "id": 409,
+      "ip": "WIND BREAKER",
+      "name": "TVアニメ『WIND BREAKER』 DARK STYLE CAFE",
+      "official_url": "https://prtimes.com/main/html/rd/p/000000411.000048489.html",
+      "prefecture": "東京都",
+      "source": "PR TIMES",
+      "start": "2027-02-11",
+      "status": "台帳登録",
+      "venue": "洒落CAFE théâtre 有楽町マルイ店"
+    },
+    {
+      "end": "2027-02-28",
       "genre": "ポップアップショップ",
       "id": 323,
       "ip": "Identity V",
@@ -4498,6 +4604,97 @@
       "start": "2027-02-19",
       "status": "公式確認済み",
       "venue": "池袋・サンシャインシティ 展示ホールA"
+    },
+    {
+      "end": "2027-03-14",
+      "genre": "コラボカフェ",
+      "id": 402,
+      "ip": "ネックビ",
+      "name": "『ネックビ』×PASELA RESOTSコラボ",
+      "official_url": "https://prtimes.com/main/html/rd/p/000000214.000119643.html",
+      "prefecture": "東京都",
+      "source": "PR TIMES",
+      "start": "2027-01-26",
+      "status": "台帳登録",
+      "venue": "カラオケパセラ新宿靖国通り店"
+    },
+    {
+      "end": "2027-03-14",
+      "genre": "コラボカフェ",
+      "id": 403,
+      "ip": "ネックビ",
+      "name": "『ネックビ』×PASELA RESOTSコラボ",
+      "official_url": "https://prtimes.com/main/html/rd/p/000000214.000119643.html",
+      "prefecture": "東京都",
+      "source": "PR TIMES",
+      "start": "2027-01-26",
+      "status": "台帳登録",
+      "venue": "カラオケパセラ秋葉原電気街店"
+    },
+    {
+      "end": "2027-03-14",
+      "genre": "コラボカフェ",
+      "id": 404,
+      "ip": "ネックビ",
+      "name": "『ネックビ』×PASELA RESOTSコラボ",
+      "official_url": "https://prtimes.com/main/html/rd/p/000000214.000119643.html",
+      "prefecture": "東京都",
+      "source": "PR TIMES",
+      "start": "2027-01-26",
+      "status": "台帳登録",
+      "venue": "カラオケパセラ池袋本店"
+    },
+    {
+      "end": "2027-03-14",
+      "genre": "コラボカフェ",
+      "id": 405,
+      "ip": "ネックビ",
+      "name": "『ネックビ』×PASELA RESOTSコラボ",
+      "official_url": "https://prtimes.com/main/html/rd/p/000000214.000119643.html",
+      "prefecture": "東京都",
+      "source": "PR TIMES",
+      "start": "2027-01-26",
+      "status": "台帳登録",
+      "venue": "カラオケパセラ上野公園前店"
+    },
+    {
+      "end": "2027-03-14",
+      "genre": "コラボカフェ",
+      "id": 406,
+      "ip": "ネックビ",
+      "name": "『ネックビ』×PASELA RESOTSコラボ",
+      "official_url": "https://prtimes.com/main/html/rd/p/000000214.000119643.html",
+      "prefecture": "神奈川県",
+      "source": "PR TIMES",
+      "start": "2027-01-26",
+      "status": "台帳登録",
+      "venue": "カラオケパセラ横浜西口店"
+    },
+    {
+      "end": "2027-03-14",
+      "genre": "コラボカフェ",
+      "id": 407,
+      "ip": "ネックビ",
+      "name": "『ネックビ』×PASELA RESOTSコラボ",
+      "official_url": "https://prtimes.com/main/html/rd/p/000000214.000119643.html",
+      "prefecture": "神奈川県",
+      "source": "PR TIMES",
+      "start": "2027-01-26",
+      "status": "台帳登録",
+      "venue": "カラオケパセラ横浜関内店"
+    },
+    {
+      "end": "2027-03-14",
+      "genre": "コラボカフェ",
+      "id": 408,
+      "ip": "ネックビ",
+      "name": "『ネックビ』×PASELA RESOTSコラボ",
+      "official_url": "https://prtimes.com/main/html/rd/p/000000214.000119643.html",
+      "prefecture": "東京都",
+      "source": "PR TIMES",
+      "start": "2027-01-26",
+      "status": "台帳登録",
+      "venue": "カラオケパセラAKIBAマルチエンターテインメント"
     },
     {
       "end": "2027-03-14",
@@ -4708,6 +4905,32 @@
       "venue": "角川武蔵野ミュージアム3F"
     },
     {
+      "end": "2027-03-28",
+      "genre": "ポップアップショップ",
+      "id": 412,
+      "ip": "ディズニー ツイステッドワンダーランド",
+      "name": "『ディズニー ツイステッドワンダーランド』プラチナジャケット アニメイトオンリーショップ",
+      "official_url": "https://www.animate.co.jp/onlyshop/55089/",
+      "prefecture": "東京都",
+      "source": "アニメイト オンリーショップ",
+      "start": "2027-03-13",
+      "status": "公式確認済み",
+      "venue": "アニメイト池袋本店7F SOUTH"
+    },
+    {
+      "end": "2027-03-29",
+      "genre": "ポップアップショップ",
+      "id": 413,
+      "ip": "桃源暗鬼",
+      "name": "TVアニメ『桃源暗鬼』POP UP STORE～with鬼國隊 inロフト～ 渋谷会場",
+      "official_url": "https://prtimes.com/main/html/rd/p/000000061.000090064.html",
+      "prefecture": "東京都",
+      "source": "PR TIMES",
+      "start": "2027-03-10",
+      "status": "台帳登録",
+      "venue": "渋谷ロフト 6階アート＆カルチャーフロア フォーラムA"
+    },
+    {
       "end": "2027-03-31",
       "genre": "体験型エンターテインメント",
       "id": 16,
@@ -4812,6 +5035,19 @@
       "venue": "東京タワー フットタウン地下1階 タワーホールB"
     },
     {
+      "end": "2027-04-12",
+      "genre": "アニメ",
+      "id": 410,
+      "ip": "薬屋のひとりごと",
+      "name": "薬屋のひとりごと 第2期展 in 松屋銀座",
+      "official_url": "https://collabo-cafe.com/events/collabo/kusuriya-anime-2nd-exhibition-matsuya-ginza-2027",
+      "prefecture": "東京都",
+      "source": "コラボカフェ",
+      "start": "2027-03-24",
+      "status": "台帳登録",
+      "venue": "松屋銀座8階 イベントスクエア"
+    },
+    {
       "end": "2027-04-15",
       "genre": "体験型エンターテインメント",
       "id": 48,
@@ -4823,6 +5059,19 @@
       "start": "2026-11-25",
       "status": "公式確認済み",
       "venue": "CREVIA BASE Tokyo"
+    },
+    {
+      "end": "2027-04-19",
+      "genre": "マンガ",
+      "id": 400,
+      "ip": "君と宇宙を歩くために",
+      "name": "Space Travelium TeNQ×君と宇宙を歩くために 『君と見上げる宇宙展』",
+      "official_url": "https://news.yahoo.co.jp/articles/a97d087bcdb21354ec4b35db26248114d879c65f?source=rss",
+      "prefecture": "東京都",
+      "source": "コミックナタリー代替Yahoo!ニュースRSS",
+      "start": "2027-02-10",
+      "status": "台帳登録",
+      "venue": "Space Travelium TeNQ内 企画展示エリア"
     },
     {
       "end": "2027-05-09",
@@ -4993,7 +5242,5 @@
       "status": "公式確認済み",
       "venue": "角川武蔵野ミュージアム 1Fグランドギャラリー"
     }
-  ],
-  "horizon": "2027-03-23",
-  "updatedAt": "2026-12-23"
+  ]
 }
