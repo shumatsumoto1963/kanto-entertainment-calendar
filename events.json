@@ -1485,6 +1485,19 @@
     },
     {
       "end": "2027-01-04",
+      "genre": "ポップアップショップ",
+      "id": 382,
+      "ip": "星旅少年",
+      "name": "「星旅少年」7巻発売記念 ポップアップショップ",
+      "official_url": "https://prtimes.jp/main/html/rd/p/000001296.000005279.html",
+      "prefecture": "東京都",
+      "source": "PR TIMES",
+      "start": "2026-12-23",
+      "status": "台帳登録",
+      "venue": "マンガ展 渋谷（MAGNET by SHIBUYA109 5F）"
+    },
+    {
+      "end": "2027-01-04",
       "genre": "ゲーム",
       "id": 182,
       "ip": "",
@@ -2161,6 +2174,19 @@
     },
     {
       "end": "2027-01-11",
+      "genre": "コラボカフェ",
+      "id": 373,
+      "ip": "グロウアップショウ",
+      "name": "アニメ「グロウアップショウ ～ひまわりのサーカス団～」×キュアメイドカフェコラボ",
+      "official_url": "https://prtimes.jp/main/html/rd/p/000001726.000099047.html",
+      "prefecture": "東京都",
+      "source": "PR TIMES",
+      "start": "2026-12-25",
+      "status": "台帳登録",
+      "venue": "キュアメイドカフェ（オノデンビル4F ジーストア・アキバ内）"
+    },
+    {
+      "end": "2027-01-11",
       "genre": "ポップアップショップ",
       "id": 320,
       "ip": "呪術廻戦",
@@ -2681,6 +2707,19 @@
     },
     {
       "end": "2027-01-18",
+      "genre": "ポップアップショップ",
+      "id": 375,
+      "ip": "たべっ子どうぶつ",
+      "name": "『たべっ子どうぶつLAND』期間限定ポップアップストア",
+      "official_url": "https://prtimes.jp/main/html/rd/p/000001032.000025517.html",
+      "prefecture": "東京都",
+      "source": "PR TIMES",
+      "start": "2027-01-06",
+      "status": "台帳登録",
+      "venue": "銀座三越 新館7階 催物会場"
+    },
+    {
+      "end": "2027-01-18",
       "genre": "マンガ",
       "id": 357,
       "ip": "真鍋昌平",
@@ -2808,6 +2847,19 @@
       "start": "2027-01-07",
       "status": "公式確認済み",
       "venue": "東京アニメセンター in DNP PLAZA SHIBUYA（渋谷モディ2F）"
+    },
+    {
+      "end": "2027-01-24",
+      "genre": "ポップアップショップ",
+      "id": 381,
+      "ip": "とんがり帽子のアトリエ",
+      "name": "TVアニメ『とんがり帽子のアトリエ』POP UP SHOP ～ワンダーランドver.～",
+      "official_url": "https://prtimes.jp/main/html/rd/p/000009957.000014827.html",
+      "prefecture": "東京都",
+      "source": "PR TIMES",
+      "start": "2027-01-08",
+      "status": "台帳登録",
+      "venue": "ブシロードクリエイティブストア 秋葉原本店"
     },
     {
       "end": "2027-01-24",
@@ -2980,6 +3032,19 @@
     },
     {
       "end": "2027-01-26",
+      "genre": "マンガ",
+      "id": 384,
+      "ip": "大家さんと僕",
+      "name": "ぼくとお父さん展 ～矢部太郎とやべみつのり～",
+      "official_url": "https://prtimes.jp/main/html/rd/p/000009296.000001719.html",
+      "prefecture": "東京都",
+      "source": "PR TIMES",
+      "start": "2026-11-28",
+      "status": "台帳登録",
+      "venue": "旧尾崎テオドラ邸"
+    },
+    {
+      "end": "2027-01-26",
       "genre": "キャラクター展示",
       "id": 248,
       "ip": "",
@@ -3110,6 +3175,19 @@
     },
     {
       "end": "2027-01-31",
+      "genre": "コラボカフェ",
+      "id": 383,
+      "ip": "コレクター・ユイ",
+      "name": "『コレクター・ユイ』×DiCE池袋店 コラボイベント",
+      "official_url": "https://prtimes.jp/main/html/rd/p/000000486.000022051.html",
+      "prefecture": "東京都",
+      "source": "PR TIMES",
+      "start": "2027-01-08",
+      "status": "台帳登録",
+      "venue": "ネットカフェ&カラオケ DiCE池袋店"
+    },
+    {
+      "end": "2027-01-31",
       "genre": "ポップアップショップ",
       "id": 234,
       "ip": "",
@@ -3120,6 +3198,32 @@
       "start": "2027-01-15",
       "status": "公式確認済み",
       "venue": "新宿マルイ 本館"
+    },
+    {
+      "end": "2027-01-31",
+      "genre": "ポップアップショップ",
+      "id": 379,
+      "ip": "魔法騎士レイアース",
+      "name": "TVアニメ「魔法騎士レイアース」POP UP STORE",
+      "official_url": "https://prtimes.jp/main/html/rd/p/000000200.000067495.html",
+      "prefecture": "東京都",
+      "source": "PR TIMES",
+      "start": "2027-01-15",
+      "status": "台帳登録",
+      "venue": "有楽町マルイ8階 SUKI PLACE6"
+    },
+    {
+      "end": "2027-01-31",
+      "genre": "コラボカフェ",
+      "id": 380,
+      "ip": "カリスマ",
+      "name": "TVアニメ『カリスマ』SANDWICH CAFE",
+      "official_url": "https://prtimes.jp/main/html/rd/p/000000412.000048489.html",
+      "prefecture": "東京都",
+      "source": "PR TIMES",
+      "start": "2027-01-15",
+      "status": "台帳登録",
+      "venue": "東急プラザ原宿ハラカド6F"
     },
     {
       "end": "2027-01-31",
@@ -3396,6 +3500,19 @@
     },
     {
       "end": "2027-02-07",
+      "genre": "マンガ",
+      "id": 376,
+      "ip": "",
+      "name": "大ヤンキー展",
+      "official_url": "https://prtimes.jp/main/html/rd/p/000000019.000158178.html",
+      "prefecture": "東京都",
+      "source": "PR TIMES",
+      "start": "2027-01-07",
+      "status": "台帳登録",
+      "venue": "東京タワー フットタウン1F タワーホール"
+    },
+    {
+      "end": "2027-02-07",
       "genre": "コラボカフェ",
       "id": 238,
       "ip": "",
@@ -3487,6 +3604,19 @@
     },
     {
       "end": "2027-02-07",
+      "genre": "コラボカフェ",
+      "id": 378,
+      "ip": "戦姫絶唱シンフォギア",
+      "name": "TVアニメ『戦姫絶唱シンフォギアＸＶ』カラフルエプロンカフェ at 洒落CAFE",
+      "official_url": "https://prtimes.jp/main/html/rd/p/000000415.000048489.html",
+      "prefecture": "東京都",
+      "source": "PR TIMES",
+      "start": "2027-01-22",
+      "status": "台帳登録",
+      "venue": "有楽町マルイ8F"
+    },
+    {
+      "end": "2027-02-07",
       "genre": "ポップアップショップ",
       "id": 317,
       "ip": "ただいま、おかえり",
@@ -3523,6 +3653,19 @@
       "start": "2026-10-28",
       "status": "公式確認済み",
       "venue": "国立新美術館 企画展示室2E"
+    },
+    {
+      "end": "2027-02-11",
+      "genre": "ポップアップショップ",
+      "id": 385,
+      "ip": "COBRA",
+      "name": "COBRA POP UP STORE〜Memory of 寺沢武一 in 埼玉",
+      "official_url": "https://prtimes.jp/main/html/rd/p/000000717.000073415.html",
+      "prefecture": "埼玉県",
+      "source": "PR TIMES",
+      "start": "2027-01-08",
+      "status": "台帳登録",
+      "venue": "TSUTAYA JR東所沢駅前店"
     },
     {
       "end": "2027-02-11",
@@ -4034,6 +4177,19 @@
     {
       "end": "2027-02-28",
       "genre": "ポップアップショップ",
+      "id": 377,
+      "ip": "ブラッククローバー",
+      "name": "TVアニメ「ブラッククローバー」POP UP SHOP",
+      "official_url": "https://prtimes.jp/main/html/rd/p/000000122.000074558.html",
+      "prefecture": "東京都",
+      "source": "PR TIMES",
+      "start": "2027-02-06",
+      "status": "台帳登録",
+      "venue": "ドン・キホーテ秋葉原店 5F"
+    },
+    {
+      "end": "2027-02-28",
+      "genre": "ポップアップショップ",
       "id": 323,
       "ip": "Identity V",
       "name": "『Identity V 第五人格』Sweet Collection Ver. オンリーショップ in アニメイト",
@@ -4069,6 +4225,19 @@
       "start": "2026-12-19",
       "status": "公式確認済み",
       "venue": "渋谷PARCO 6F THE GUEST CAFE BY PARCO"
+    },
+    {
+      "end": "2027-03-01",
+      "genre": "ポップアップショップ",
+      "id": 374,
+      "ip": "桃源暗鬼",
+      "name": "TVアニメ『桃源暗鬼』POP UP STORE～with鬼國隊 inロフト～ 川崎会場",
+      "official_url": "https://prtimes.jp/main/html/rd/p/000000061.000090064.html",
+      "prefecture": "神奈川県",
+      "source": "PR TIMES",
+      "start": "2027-02-10",
+      "status": "台帳登録",
+      "venue": "川崎ロフト 3階バラエティ雑貨売場"
     },
     {
       "end": "2027-03-01",
