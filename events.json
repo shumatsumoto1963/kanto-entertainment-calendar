@@ -1,7 +1,7 @@
 {
-  "asOf": "2026-12-24",
-  "horizon": "2027-03-24",
-  "updatedAt": "2026-12-24",
+  "asOf": "2026-12-25",
+  "horizon": "2027-03-25",
+  "updatedAt": "2026-12-25",
   "events": [
     {
       "end": "2026-11-23",
@@ -1304,6 +1304,19 @@
       "venue": "ギャラリーしみず"
     },
     {
+      "end": "2026-12-28",
+      "genre": "マンガ",
+      "id": 417,
+      "ip": "フールナイト",
+      "name": "フールナイト メタルキャンバスアート展 in 横浜",
+      "official_url": "https://collabo-cafe.com/events/collabo/fool-night-metal-canvas-art-exhibition-yokohama-2026",
+      "prefecture": "神奈川県",
+      "source": "コラボカフェ",
+      "start": "2026-12-25",
+      "status": "台帳登録",
+      "venue": "ギャラリーしみず"
+    },
+    {
       "end": "2026-12-29",
       "genre": "その他IP催事",
       "id": 397,
@@ -2072,6 +2085,19 @@
     },
     {
       "end": "2027-01-11",
+      "genre": "その他IP催事",
+      "id": 419,
+      "ip": "集英社",
+      "name": "集英社創業100周年記念企画『おしゃれするのは誰のため？展 ファッション雑誌が映し出す時代とジェンダー』",
+      "official_url": "https://animeanime.jp/article/2026/12/24/105916.html",
+      "prefecture": "東京都",
+      "source": "アニメ！アニメ！",
+      "start": "2026-12-11",
+      "status": "台帳登録",
+      "venue": "渋谷ヒカリエ 9F ヒカリエホール"
+    },
+    {
+      "end": "2027-01-11",
       "genre": "キャラクター展示",
       "id": 123,
       "ip": "",
@@ -2290,6 +2316,19 @@
       "start": "2026-12-26",
       "status": "台帳登録",
       "venue": "アニメイト池袋本店"
+    },
+    {
+      "end": "2027-01-11",
+      "genre": "ポップアップショップ",
+      "id": 420,
+      "ip": "PUKEY GODDESS SHOT TRICK",
+      "name": "「PUKEY GODDESS SHOT TRICK」単独POP UP STORE",
+      "official_url": "https://www.4gamer.net/games/002/G100266/20261224033/",
+      "prefecture": "神奈川県",
+      "source": "4Gamer",
+      "start": "2026-12-26",
+      "status": "台帳登録",
+      "venue": "横浜スカイビル"
     },
     {
       "end": "2027-01-11",
@@ -2877,6 +2916,19 @@
       "venue": "東京スカイツリー1F SKYTREE SPACE"
     },
     {
+      "end": "2027-01-19",
+      "genre": "その他IP催事",
+      "id": 418,
+      "ip": "純烈",
+      "name": "純烈展 〜ウソを真にした20年 包み隠さず〜",
+      "official_url": "https://collabo-cafe.com/events/collabo/junretsu-exhibition-daimaru-tokyo-2027",
+      "prefecture": "東京都",
+      "source": "コラボカフェ",
+      "start": "2027-01-07",
+      "status": "台帳登録",
+      "venue": "大丸東京店 11階催事場"
+    },
+    {
       "end": "2027-01-20",
       "genre": "ポップアップショップ",
       "id": 173,
@@ -2914,6 +2966,19 @@
       "start": "2027-01-03",
       "status": "公式確認済み",
       "venue": "BEAMギャラリー"
+    },
+    {
+      "end": "2027-01-22",
+      "genre": "ポップアップショップ",
+      "id": 426,
+      "ip": "ロックンロール教団",
+      "name": "『ロックンロールを始めよう』発売記念POP-UPショップ",
+      "official_url": "https://prtimes.com/main/html/rd/p/000000441.000033531.html",
+      "prefecture": "東京都",
+      "source": "PR TIMES",
+      "start": "2027-01-08",
+      "status": "台帳登録",
+      "venue": "ディスクユニオン ROCK in TOKYO"
     },
     {
       "end": "2027-01-23",
@@ -2966,6 +3031,19 @@
       "start": "2026-11-21",
       "status": "公式確認済み",
       "venue": "太田市美術館・図書館"
+    },
+    {
+      "end": "2027-01-24",
+      "genre": "コラボカフェ",
+      "id": 416,
+      "ip": "トリッカル・もちもちほっぺ大作戦",
+      "name": "トリッカル・もちもちほっぺ大作戦×キュアメイドカフェ ～あなたの完璧なメイドになるために！～",
+      "official_url": "https://www.enjoytokyo.jp/event/2096737/",
+      "prefecture": "東京都",
+      "source": "レッツエンジョイ東京",
+      "start": "2026-12-24",
+      "status": "台帳登録",
+      "venue": "キュアメイドカフェ"
     },
     {
       "end": "2027-01-24",
@@ -3031,6 +3109,19 @@
       "start": "2027-01-08",
       "status": "台帳登録",
       "venue": "池袋PARCO本館6階 INFOLENS GEEK SHOP池袋パルコ店"
+    },
+    {
+      "end": "2027-01-24",
+      "genre": "その他IP催事",
+      "id": 425,
+      "ip": "仮面ライダーガヴ",
+      "name": "ミュージカル 「仮面ライダーガヴ」 -ストマック・スイートホーム-",
+      "official_url": "https://sunshinecity.jp/event/entry-39469.html",
+      "prefecture": "東京都",
+      "source": "サンシャインシティ",
+      "start": "2027-01-08",
+      "status": "公式確認済み",
+      "venue": "サンシャイン劇場"
     },
     {
       "end": "2027-01-24",
@@ -3320,6 +3411,19 @@
     },
     {
       "end": "2027-01-31",
+      "genre": "ポップアップショップ",
+      "id": 424,
+      "ip": "ウルトラマン",
+      "name": "ULTRAMAN キャラポップストア",
+      "official_url": "https://bandainamco-am.co.jp/chara_shop/ultraman/?bnam_=005",
+      "prefecture": "東京都",
+      "source": "バンダイナムコ Cross Store 東京",
+      "start": "2026-12-18",
+      "status": "公式確認済み",
+      "venue": "バンダイナムコ Cross Store アトレ秋葉原店"
+    },
+    {
+      "end": "2027-01-31",
       "genre": "ゲーム",
       "id": 165,
       "ip": "ブルーアーカイブ",
@@ -3382,6 +3486,19 @@
       "start": "2027-01-08",
       "status": "台帳登録",
       "venue": "ネットカフェ&カラオケ DiCE池袋店"
+    },
+    {
+      "end": "2027-01-31",
+      "genre": "ポップアップショップ",
+      "id": 421,
+      "ip": "BanG Dream! MyGO!!!!! // Ave Mujica",
+      "name": "TVアニメ「BanG Dream! MyGO!!!!! // Ave Mujica」放送記念 フェア in アニメイト池袋本店",
+      "official_url": "https://www.animate.co.jp/onlyshop/56902/",
+      "prefecture": "東京都",
+      "source": "アニメイト オンリーショップ",
+      "start": "2027-01-08",
+      "status": "公式確認済み",
+      "venue": "アニメイト池袋本店 1F 北館"
     },
     {
       "end": "2027-01-31",
@@ -3865,6 +3982,19 @@
       "venue": "国立新美術館 企画展示室2E"
     },
     {
+      "end": "2027-02-08",
+      "genre": "アニメ",
+      "id": 423,
+      "ip": "科学忍者隊ガッチャマン",
+      "name": "科学忍者隊ガッチャマン MetalCanvasArt展",
+      "official_url": "https://gallery.gaaat.com/pages/gatchaman",
+      "prefecture": "東京都",
+      "source": "GAAAT GALLERY",
+      "start": "2027-02-05",
+      "status": "公式確認済み",
+      "venue": "GAAAT GALLERY TOKYO"
+    },
+    {
       "end": "2027-02-11",
       "genre": "ポップアップショップ",
       "id": 385,
@@ -4214,6 +4344,19 @@
       "start": "2027-02-04",
       "status": "公式確認済み",
       "venue": "WHAT CAFE（東京・天王洲・寺田倉庫）"
+    },
+    {
+      "end": "2027-02-23",
+      "genre": "ポップアップショップ",
+      "id": 422,
+      "ip": "輪るピングドラム",
+      "name": "輪るピングドラム 15th Anniversary ONLY SHOP",
+      "official_url": "https://www.animate.co.jp/onlyshop/56036/",
+      "prefecture": "東京都",
+      "source": "アニメイト オンリーショップ",
+      "start": "2027-02-06",
+      "status": "公式確認済み",
+      "venue": "アニメイト池袋本店 7F NORTH"
     },
     {
       "end": "2027-02-28",
