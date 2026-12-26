@@ -1,7 +1,7 @@
 {
-  "asOf": "2026-12-26",
-  "horizon": "2027-03-26",
-  "updatedAt": "2026-12-26",
+  "asOf": "2026-12-27",
+  "horizon": "2027-03-27",
+  "updatedAt": "2026-12-27",
   "events": [
     {
       "end": "2026-11-23",
@@ -2563,6 +2563,32 @@
       "start": "2026-12-18",
       "status": "台帳登録",
       "venue": "渋谷ロフト"
+    },
+    {
+      "end": "2027-01-12",
+      "genre": "体験型エンターテインメント",
+      "id": 462,
+      "ip": "サンリオキャラクターズ",
+      "name": "NEW YEAR PUROLAND 2027",
+      "official_url": "https://animeanime.jp/article/2026/12/26/105982.html",
+      "prefecture": "東京都",
+      "source": "アニメ！アニメ！",
+      "start": "2026-12-26",
+      "status": "台帳登録",
+      "venue": "サンリオピューロランド"
+    },
+    {
+      "end": "2027-01-13",
+      "genre": "ポップアップショップ",
+      "id": 461,
+      "ip": "キャラジャン",
+      "name": "「キャラジャン」ポップアップストア",
+      "official_url": "https://prtimes.com/main/html/rd/p/000000015.000166961.html",
+      "prefecture": "東京都",
+      "source": "PR TIMES",
+      "start": "2026-12-30",
+      "status": "台帳登録",
+      "venue": "SHIBUYA TSUTAYA 1F"
     },
     {
       "end": "2027-01-14",
