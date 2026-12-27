@@ -1292,6 +1292,19 @@
     },
     {
       "end": "2026-12-29",
+      "genre": "ポップアップショップ",
+      "id": 465,
+      "ip": "旅するマメしば",
+      "name": "旅するマメしば POPUP SHOP",
+      "official_url": "https://www.0101.co.jp/003/event/detail.html?article_seq=146474&article_type=sto",
+      "prefecture": "東京都",
+      "source": "マルイ店舗情報",
+      "start": "2026-12-23",
+      "status": "公式確認済み",
+      "venue": "新宿マルイ 本館"
+    },
+    {
+      "end": "2026-12-29",
       "genre": "その他IP催事",
       "id": 397,
       "ip": "押切蓮介・田中かえ",
@@ -1627,6 +1640,19 @@
       "start": "2026-12-25",
       "status": "台帳登録",
       "venue": "海老名マルイ"
+    },
+    {
+      "end": "2027-01-04",
+      "genre": "ポップアップショップ",
+      "id": 466,
+      "ip": "おさるのジョージ",
+      "name": "おさるのジョージ うきうきマーケット",
+      "official_url": "https://www.0101.co.jp/053/event/detail.html?article_seq=146447&article_type=sto",
+      "prefecture": "埼玉県",
+      "source": "マルイ店舗情報",
+      "start": "2026-12-25",
+      "status": "公式確認済み",
+      "venue": "大宮マルイ"
     },
     {
       "end": "2027-01-05",
@@ -2578,6 +2604,19 @@
       "venue": "東京駅一番街 地下1階 東京キャラクターストリート F階段下ワゴン"
     },
     {
+      "end": "2027-01-14",
+      "genre": "ポップアップショップ",
+      "id": 467,
+      "ip": "機動警察パトレイバー",
+      "name": "『機動警察パトレイバー』新春 隊長だらけのPOP-UPショップ",
+      "official_url": "https://www.0101.co.jp/054/event/detail.html?article_seq=146550&article_type=sto",
+      "prefecture": "東京都",
+      "source": "マルイ店舗情報",
+      "start": "2027-01-05",
+      "status": "公式確認済み",
+      "venue": "錦糸町マルイ"
+    },
+    {
       "end": "2027-01-15",
       "genre": "体験型エンターテインメント",
       "id": 237,
@@ -3087,6 +3126,32 @@
     {
       "end": "2027-01-20",
       "genre": "ポップアップショップ",
+      "id": 468,
+      "ip": "mofusand",
+      "name": "mofusand TOKYO POP UP SHOP",
+      "official_url": "https://www.0101.co.jp/084/event/detail.html?article_seq=146555&article_type=sto",
+      "prefecture": "東京都",
+      "source": "マルイ店舗情報",
+      "start": "2027-01-07",
+      "status": "公式確認済み",
+      "venue": "北千住マルイ"
+    },
+    {
+      "end": "2027-01-20",
+      "genre": "ポップアップショップ",
+      "id": 469,
+      "ip": "ちいかわ",
+      "name": "ちいかわ POP UP STORE",
+      "official_url": "https://www.0101.co.jp/084/event/detail.html?article_seq=146556&article_type=sto",
+      "prefecture": "東京都",
+      "source": "マルイ店舗情報",
+      "start": "2027-01-07",
+      "status": "公式確認済み",
+      "venue": "北千住マルイ"
+    },
+    {
+      "end": "2027-01-20",
+      "genre": "ポップアップショップ",
       "id": 392,
       "ip": "SAKAMOTO DAYS",
       "name": "TVアニメ『SAKAMOTO DAYS』 in eeo POP-UP STORE",
@@ -3330,6 +3395,32 @@
       "start": "2027-01-15",
       "status": "台帳登録",
       "venue": "有楽町マルイ"
+    },
+    {
+      "end": "2027-01-24",
+      "genre": "ポップアップショップ",
+      "id": 470,
+      "ip": "しゅごキャラ！",
+      "name": "TVアニメ『しゅごキャラ！』探偵と怪盗 POP UP SHOP",
+      "official_url": "https://www.0101.co.jp/005/event/detail.html?article_seq=146422&article_type=sto",
+      "prefecture": "東京都",
+      "source": "マルイ店舗情報",
+      "start": "2027-01-15",
+      "status": "公式確認済み",
+      "venue": "新宿マルイ アネックス"
+    },
+    {
+      "end": "2027-01-24",
+      "genre": "ポップアップショップ",
+      "id": 471,
+      "ip": "私の百合はお仕事です！",
+      "name": "『私の百合はお仕事です！』10周年記念POP UP SHOP",
+      "official_url": "https://www.0101.co.jp/078/event/detail.html?article_seq=146395&article_type=sto",
+      "prefecture": "神奈川県",
+      "source": "マルイ店舗情報",
+      "start": "2027-01-15",
+      "status": "公式確認済み",
+      "venue": "マルイファミリー溝口"
     },
     {
       "end": "2027-01-24",
