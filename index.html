@@ -103,7 +103,7 @@ function render(){
 fetch('events.json').then(r=>r.json()).then(data=>{
  events=data.events||[];
  document.getElementById('meta').textContent='最終更新 '+(data.updatedAt||data.asOf||'')+(data.horizon?'　収録対象 〜'+data.horizon:'');
- const GENRE_ORDER=['ゲーム','マンガ','アニメ','映画・特撮','キャラクター展示','模型・ホビー','体験型エンターテインメント','ポップアップショップ','コラボカフェ','コスプレ','その他IP催事'];
+ const GENRE_ORDER=['ゲーム','マンガ','アニメ','映画・特撮','キャラクター展示','模型・ホビー','体験型エンターテインメント','ポップアップショップ','コラボカフェ','その他IP催事'];
  [...new Set(events.map(e=>e.prefecture).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'ja')).forEach(v=>{const o=document.createElement('option');o.value=o.textContent=v;document.getElementById('pref').append(o)});
  const genreBtn=document.getElementById('genreBtn'),genrePanel=document.getElementById('genrePanel'),chips=document.getElementById('genreChips');
  const genres=[...new Set(events.map(e=>e.genre).filter(Boolean))].sort((a,b)=>GENRE_ORDER.indexOf(a)-GENRE_ORDER.indexOf(b));
