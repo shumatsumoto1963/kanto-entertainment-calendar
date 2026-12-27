@@ -17,6 +17,14 @@ h1{font-size:26px;margin:0 0 4px;letter-spacing:.02em}.sub{color:var(--sub);marg
 .filters{display:grid;grid-template-columns:2fr 1fr 1fr;gap:12px;padding:12px 16px;border-bottom:1px solid var(--line)}
 .filters label{font-size:13px;color:var(--sub);display:block;margin-bottom:6px}
 .filters input,.filters select{width:100%;padding:8px 10px;border:1px solid var(--line);border-radius:10px;font-size:15px;background:#fff;color:var(--ink)}
+#genreBtn{width:100%;padding:8px 10px;border:1px solid var(--line);border-radius:10px;font-size:15px;background:#fff;color:var(--ink);text-align:left;cursor:pointer;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#genrePanel{grid-column:1/-1;border:1px solid var(--line);border-radius:10px;padding:10px 12px;background:#fafbfe}
+#genrePanel .acts{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:8px}
+#genrePanel .acts button{border:1px solid var(--line);background:#fff;border-radius:999px;padding:5px 12px;font-size:13px;cursor:pointer;color:var(--ink)}
+#genrePanel .acts button.on{background:var(--accbg);border-color:#c7c2f2;color:var(--acc);font-weight:700}
+#genreChips{display:flex;gap:8px;flex-wrap:wrap}
+#genreChips button{border:1px solid var(--line);background:#fff;border-radius:999px;padding:5px 12px;font-size:13px;cursor:pointer;color:var(--ink)}
+#genreChips button.on{background:var(--accbg);border-color:#c7c2f2;color:var(--acc);font-weight:700}
 .bar{display:flex;justify-content:space-between;align-items:center;padding:8px 16px;font-size:13px;border-bottom:1px solid var(--line);color:var(--sub)}
 .bar button{border:none;background:none;color:var(--sub);font-size:13px;cursor:pointer;margin-left:12px;padding:2px;text-decoration:underline}
 table{width:100%;border-collapse:collapse}th{text-align:left;color:var(--sub);font-size:13px;padding:12px 20px;border-bottom:1px solid var(--line);background:#fafbfe}
@@ -43,7 +51,8 @@ td a{color:var(--acc);font-weight:700;text-decoration:none}td a:hover{text-decor
 <div class="filters">
 <div><label>キーワード</label><input id="q" type="search" placeholder="イベント名・IP・会場など"></div>
 <div><label>都県</label><select id="pref"><option value="">すべての都県</option></select></div>
-<div><label>ジャンル</label><select id="genre"><option value="">すべてのジャンル</option></select></div>
+<div><label>ジャンル（複数選択可）</label><button id="genreBtn" type="button">すべてのジャンル</button></div>
+<div id="genrePanel" style="display:none"><div class="acts"><button id="genreAll" type="button">すべて</button><button id="genreNotPopup" type="button">ポップアップショップ以外</button></div><div id="genreChips"></div></div>
 </div>
 <div class="bar"><span id="count"></span><span><button id="reload">再読み込み</button><button id="csv">全件CSV出力</button></span></div>
 <table><thead><tr><th>イベント</th><th>開催期間</th><th>都県・会場</th><th>開催状況</th><th>確認状況</th></tr></thead><tbody id="list"></tbody></table>
@@ -53,7 +62,7 @@ td a{color:var(--acc);font-weight:700;text-decoration:none}td a:hover{text-decor
 const DAY=86400000,today=new Date();today.setHours(0,0,0,0);
 const d=s=>{const[a,b,c]=s.split('-').map(Number);return new Date(a,b-1,c)};
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-let events=[],tab='all',selMonth='';
+let events=[],tab='all',selMonth='';const selGenres=new Set();
 const TABS=[['all','通常一覧'],['month','月別'],['now','開催中'],['weekend','今週末'],['nextweekend','来週末'],['upcoming','開催予定'],['ended','終了・保管']];
 const state=e=>d(e.end)<today?'終了':d(e.start)>today?'開催予定':'開催中';
 const WD='日月火水木金土';
@@ -68,8 +77,8 @@ function inTab(e){const s=state(e);const r=range(tab);
  if(tab==='now')return s==='開催中';if(tab==='upcoming')return s==='開催予定';if(tab==='ended')return s==='終了';
  return s!=='終了';}
 function render(){
- const q=document.getElementById('q').value.trim().toLowerCase(),pref=document.getElementById('pref').value,genre=document.getElementById('genre').value;
- const rows=events.filter(e=>inTab(e)&&(!pref||e.prefecture===pref)&&(!genre||e.genre===genre)&&(!q||[e.name,e.ip,e.venue,e.genre].join(' ').toLowerCase().includes(q)))
+ const q=document.getElementById('q').value.trim().toLowerCase(),pref=document.getElementById('pref').value;
+ const rows=events.filter(e=>inTab(e)&&(!pref||e.prefecture===pref)&&(!selGenres.size||selGenres.has(e.genre))&&(!q||[e.name,e.ip,e.venue,e.genre].join(' ').toLowerCase().includes(q)))
   .sort((a,b)=>{
    if(tab==='now')return a.end.localeCompare(b.end)||a.start.localeCompare(b.start);
    if(tab==='ended')return b.end.localeCompare(a.end);
@@ -87,7 +96,7 @@ function render(){
   const sec=(label,list)=>list.length?`<tr class="month"><td colspan="5">${label}（${list.length}件）</td></tr>`+list.map(rowHtml).join(''):'';
   document.getElementById('list').innerHTML=(sec('その月に始まるもの',starts)+sec('その月に終わるもの',ends)+sec('その月も開催中',ongoing))||'<tr><td colspan="5">該当なし</td></tr>';
  }else{
-  document.getElementById('count').textContent=`${rows.length} 件表示 ／ 全 ${events.length} 件`;
+  document.getElementById('count').textContent=`${rows.length} 件表示 ／ 全 ${events.length} 件`+(selGenres.size?`　ジャンル: ${[...selGenres].join('・')}`:'');
   document.getElementById('list').innerHTML=rows.map(rowHtml).join('')||'<tr><td colspan="5">該当なし</td></tr>';
  }
 }
@@ -95,13 +104,22 @@ fetch('events.json').then(r=>r.json()).then(data=>{
  events=data.events||[];
  document.getElementById('meta').textContent='最終更新 '+(data.updatedAt||data.asOf||'')+(data.horizon?'　収録対象 〜'+data.horizon:'');
  const GENRE_ORDER=['ゲーム','マンガ','アニメ','映画・特撮','キャラクター展示','模型・ホビー','体験型エンターテインメント','ポップアップショップ','コラボカフェ','コスプレ','その他IP催事'];
- for(const[id,key]of[['pref','prefecture'],['genre','genre']])
-  [...new Set(events.map(e=>e[key]).filter(Boolean))].sort((a,b)=>key==='genre'?(GENRE_ORDER.indexOf(a)-GENRE_ORDER.indexOf(b)):a.localeCompare(b,'ja')).forEach(v=>{const o=document.createElement('option');o.value=o.textContent=v;document.getElementById(id).append(o)});
+ [...new Set(events.map(e=>e.prefecture).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'ja')).forEach(v=>{const o=document.createElement('option');o.value=o.textContent=v;document.getElementById('pref').append(o)});
+ const genreBtn=document.getElementById('genreBtn'),genrePanel=document.getElementById('genrePanel'),chips=document.getElementById('genreChips');
+ const genres=[...new Set(events.map(e=>e.genre).filter(Boolean))].sort((a,b)=>GENRE_ORDER.indexOf(a)-GENRE_ORDER.indexOf(b));
+ function syncGenre(){[...chips.children].forEach(c=>c.classList.toggle('on',selGenres.has(c.dataset.g)));
+  document.getElementById('genreNotPopup').classList.toggle('on',selGenres.size===genres.length-1&&!selGenres.has('ポップアップショップ'));
+  genreBtn.textContent=!selGenres.size?'すべてのジャンル':(selGenres.size===genres.length-1&&!selGenres.has('ポップアップショップ'))?'ポップアップ以外':selGenres.size+'件選択中';}
+ genres.forEach(g=>{const b=document.createElement('button');b.type='button';b.dataset.g=g;b.textContent=g;b.onclick=()=>{selGenres.has(g)?selGenres.delete(g):selGenres.add(g);syncGenre();render()};chips.append(b)});
+ genreBtn.onclick=()=>{genrePanel.style.display=genrePanel.style.display==='none'?'block':'none'};
+ document.getElementById('genreAll').onclick=()=>{selGenres.clear();syncGenre();render()};
+ document.getElementById('genreNotPopup').onclick=()=>{selGenres.clear();genres.filter(g=>g!=='ポップアップショップ').forEach(g=>selGenres.add(g));syncGenre();render()};
+ syncGenre();
  const tabs=document.getElementById('tabs');
  const COUNTS={now:events.filter(e=>state(e)==='開催中').length,upcoming:events.filter(e=>state(e)==='開催予定').length,ended:events.filter(e=>state(e)==='終了').length};
  TABS.forEach(([k,label])=>{const b=document.createElement('button');b.textContent=label+(COUNTS[k]!=null?' '+COUNTS[k]+'件':'');if(k===tab)b.className='on';
   b.onclick=()=>{tab=k;document.getElementById('monthbar').style.display=k==='month'?'block':'none';[...tabs.children].forEach(x=>x.classList.remove('on'));b.classList.add('on');render()};tabs.append(b)});
- ['q','pref','genre'].forEach(id=>document.getElementById(id).addEventListener('input',render));
+ ['q','pref'].forEach(id=>document.getElementById(id).addEventListener('input',render));
  const months=[...new Set(events.flatMap(e=>{const out=[];let cur=new Date(d(e.start).getFullYear(),d(e.start).getMonth(),1);const end=d(e.end);while(cur<=end){out.push(cur.getFullYear()+'-'+String(cur.getMonth()+1).padStart(2,'0'));cur=new Date(cur.getFullYear(),cur.getMonth()+1,1)}return out}))].sort();
  const msel=document.getElementById('month');months.forEach(m=>{const o=document.createElement('option');o.value=m;o.textContent=m.replace('-','年')+'月';msel.append(o)});
  selMonth=today.getFullYear()+'-'+String(today.getMonth()+1).padStart(2,'0');if(months.includes(selMonth))msel.value=selMonth;else selMonth=msel.value;
