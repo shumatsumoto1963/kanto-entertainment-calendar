@@ -1,7 +1,7 @@
 {
-  "asOf": "2026-12-28",
-  "horizon": "2027-03-28",
-  "updatedAt": "2026-12-28",
+  "asOf": "2026-12-29",
+  "horizon": "2027-03-29",
+  "updatedAt": "2026-12-29",
   "events": [
     {
       "end": "2026-11-23",
@@ -2501,6 +2501,19 @@
     },
     {
       "end": "2027-01-11",
+      "genre": "ポップアップショップ",
+      "id": 474,
+      "ip": "ディズニー",
+      "name": "Disney THE MARKET in 伊勢丹新宿店",
+      "official_url": "https://www.enjoytokyo.jp/event/2011078/",
+      "prefecture": "東京都",
+      "source": "レッツエンジョイ東京",
+      "start": "2027-01-03",
+      "status": "台帳登録",
+      "venue": "伊勢丹新宿店 本館6階 催物場"
+    },
+    {
+      "end": "2027-01-11",
       "genre": "その他IP催事",
       "id": 216,
       "ip": "",
@@ -2576,6 +2589,19 @@
       "start": "2026-12-26",
       "status": "台帳登録",
       "venue": "サンリオピューロランド"
+    },
+    {
+      "end": "2027-01-12",
+      "genre": "ポップアップショップ",
+      "id": 475,
+      "ip": "シティーハンター",
+      "name": "CITY HUNTER POP UP STORE -Midnight Rendezvous- in 新宿",
+      "official_url": "https://animeanime.jp/article/2026/12/28/106028.html",
+      "prefecture": "東京都",
+      "source": "アニメ！アニメ！",
+      "start": "2026-12-28",
+      "status": "台帳登録",
+      "venue": "ハンズ新宿店5階"
     },
     {
       "end": "2027-01-13",
