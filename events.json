@@ -4750,6 +4750,19 @@
     },
     {
       "end": "2027-02-23",
+      "genre": "体験型エンターテインメント",
+      "id": 472,
+      "ip": "銀河特急 ミルキー☆サブウェイ",
+      "name": "銀河遊園特急 ミルキー☆サブウェイ-ジョイポリス直通線-",
+      "official_url": "https://tokyo-joypolis.com/event/milkyg_jp/index.html",
+      "prefecture": "東京都",
+      "source": "コミックナタリー（Yahoo!ニュース経由）",
+      "start": "2026-12-28",
+      "status": "公式確認済み",
+      "venue": "東京ジョイポリス"
+    },
+    {
+      "end": "2027-02-23",
       "genre": "アニメ",
       "id": 411,
       "ip": "BanG Dream!",
