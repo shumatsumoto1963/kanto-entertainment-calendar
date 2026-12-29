@@ -1,7 +1,7 @@
 {
-  "asOf": "2026-12-29",
-  "horizon": "2027-03-29",
-  "updatedAt": "2026-12-29",
+  "asOf": "2026-12-30",
+  "horizon": "2027-03-30",
+  "updatedAt": "2026-12-30",
   "events": [
     {
       "end": "2026-11-23",
@@ -3464,6 +3464,19 @@
     {
       "end": "2027-01-24",
       "genre": "ポップアップショップ",
+      "id": 477,
+      "ip": "ひゃくえむ。",
+      "name": "劇場アニメ『ひゃくえむ。』POP UP STORE",
+      "official_url": "https://news.yahoo.co.jp/articles/64d4768c08484bb289a871ac5daad3be7288b5c2?source=rss",
+      "prefecture": "東京都",
+      "source": "コミックナタリー代替Yahoo!ニュースRSS",
+      "start": "2027-01-15",
+      "status": "台帳登録",
+      "venue": "MAGNET by SHIBUYA109 5F JOL Collab Store"
+    },
+    {
+      "end": "2027-01-24",
+      "genre": "ポップアップショップ",
       "id": 299,
       "ip": "",
       "name": "終活クラブ 新宿大宴会 POP UP SHOP",
@@ -5059,6 +5072,19 @@
       "start": "2027-02-05",
       "status": "台帳登録",
       "venue": "渋谷エクセルホテル東急 ラウンジ「エスタシオン カフェ」"
+    },
+    {
+      "end": "2027-02-28",
+      "genre": "その他IP催事",
+      "id": 476,
+      "ip": "にしむらゆうじ",
+      "name": "にしむらゆうじのひみつ展",
+      "official_url": "https://collabo-cafe.com/events/collabo/nishimurayuji-himitsu-ten-tokyo-kyoto-fukuoka-2026-2027",
+      "prefecture": "東京都",
+      "source": "コラボカフェ",
+      "start": "2027-02-05",
+      "status": "台帳登録",
+      "venue": "ギンザミライミュージアム"
     },
     {
       "end": "2027-02-28",
