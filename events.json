@@ -1,7 +1,7 @@
 {
-  "asOf": "2026-12-30",
-  "horizon": "2027-03-30",
-  "updatedAt": "2026-12-30",
+  "asOf": "2026-12-31",
+  "horizon": "2027-03-31",
+  "updatedAt": "2026-12-31",
   "events": [
     {
       "end": "2026-11-23",
@@ -2656,6 +2656,19 @@
       "venue": "錦糸町マルイ"
     },
     {
+      "end": "2027-01-14",
+      "genre": "ポップアップショップ",
+      "id": 478,
+      "ip": "MOMOREI",
+      "name": "MOMOREI POP UP SHOP i love it -rico&pinco's closet-",
+      "official_url": "https://www.tokyoeki-1bangai.co.jp/event/detail/index_cd-001312.html",
+      "prefecture": "東京都",
+      "source": "東京駅一番街",
+      "start": "2027-01-08",
+      "status": "公式確認済み",
+      "venue": "東京駅一番街 地下1階 東京キャラクターストリート K階段下ワゴン"
+    },
+    {
       "end": "2027-01-15",
       "genre": "体験型エンターテインメント",
       "id": 237,
@@ -3135,6 +3148,32 @@
       "start": "2026-12-19",
       "status": "公式確認済み",
       "venue": "東京スカイツリー1F SKYTREE SPACE"
+    },
+    {
+      "end": "2027-01-19",
+      "genre": "ポップアップショップ",
+      "id": 479,
+      "ip": "結界師",
+      "name": "『結界師』 POP UP SHOP",
+      "official_url": "https://news.yahoo.co.jp/articles/7cc2d89e957b3ef5a3a727a4c3e63102a8466a58?source=rss",
+      "prefecture": "東京都",
+      "source": "コミックナタリー代替Yahoo!ニュースRSS",
+      "start": "2027-01-05",
+      "status": "台帳登録",
+      "venue": "SHIBUYA TSUTAYA 6F IP書店"
+    },
+    {
+      "end": "2027-01-19",
+      "genre": "マンガ",
+      "id": 480,
+      "ip": "国民クイズ",
+      "name": "『国民クイズ』原画展",
+      "official_url": "https://news.yahoo.co.jp/articles/2c1b46d1ba8ef1bb4618b23ded55a04027936557?source=rss",
+      "prefecture": "東京都",
+      "source": "コミックナタリー代替Yahoo!ニュースRSS",
+      "start": "2027-01-06",
+      "status": "台帳登録",
+      "venue": "代官山蔦屋書店1号館2階"
     },
     {
       "end": "2027-01-19",
